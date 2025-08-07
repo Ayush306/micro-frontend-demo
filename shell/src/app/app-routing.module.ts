@@ -5,15 +5,17 @@ import { RouterModule, Routes } from '@angular/router';
 const routes: Routes = [
   {
     path: '',
-    redirectTo: '/apps',
+    redirectTo: '',
     pathMatch: 'full',
   },
   {
-    path: 'apps',
+    path: '',
     children: [
       {
         path: 'mfe1',
-        loadChildren: () =>import('mfe1/CounterModule').then((m) => m.CounterModule)},
+        loadChildren: () =>import('mfe1/CounterModule').then((m) => m.CounterModule),
+        outlet:'mfe1'
+      },
       {
         path: 'mfe2',
         loadChildren: () =>
@@ -22,6 +24,7 @@ const routes: Routes = [
             remoteName: 'mfe2',
             exposedModule: './AppModule', // Replace with your module
           }).then((m) => m.AppModule),
+          outlet:'mfe2'
       },
     ],
   },

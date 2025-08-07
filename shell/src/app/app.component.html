@@ -1,13 +1,36 @@
+<!-- <router-outlet></router-outlet> -->
 <nav>
-    <ul>
-      <li><a href="">Home</a> </li>
-      <li (click)="goTo('mfe1')"> MFE1</li>
-      <li (click)="goTo('mfe2')">  MFE2</li>
-    </ul>
-  </nav>
+  <ul>
+    <li><a href="">Home</a> </li>
+    <li (click)="goTo('mfe1')"> MFE1</li>
+    <li (click)="goTo('mfe2')"> MFE2</li>
+  </ul>
+</nav>
 <div class="host-container">
-    <h1>Host application {{messageMfe1}}</h1>
-    <p style="color: red;"><strong>message from mfe1: </strong>{{messageMfe1}}</p>
-<button (click)="openDialog()"> open from mfe1 </button>{{receviedData}}
-    <router-outlet></router-outlet>
+  <h1>Host application {{messageMfe1}}</h1>
+  <!-- <p style="color: red;"><strong>message from mfe1: </strong>{{messageMfe1}}</p> -->
+
+  <div class="buttons-container">
+    <button (click)="openDialog()"> open from mfe1 </button>
+    <button (click)="event2()">emitEvent2</button>
+    <button (click)="counter()" style="width: 40px;">+</button>
+    <button (click)="minus()" style="width: 40px;">-</button>
+  </div>
+</div>
+<div class="remote-container">
+  <div class="remote">
+    <div #appContainer></div>
+    <div #counterContainer> </div>
+  </div>
+  <div class="remote">
+    <!-- <div #appContainer2></div> -->
+
+    <div class="mfe1">
+      <!-- <router-outlet name="mfe1"></router-outlet> -->
+    </div>
+  
+    <div class="mfe2">
+      <!-- <router-outlet name="mfe2"></router-outlet> -->
+    </div>
+  </div>
 </div>

@@ -27,17 +27,10 @@ module.exports = {
   },
   plugins: [
     new ModuleFederationPlugin({
-        // For remotes (please adjust)
-        // name: "shell",
-        // filename: "remoteEntry.js",
-        // exposes: {
-        //     './Component': './/src/app/app.component.ts',
-        // },
-
         // For hosts (please adjust)
         remotes: {
-            "mfe1": "mfe1@http://localhost:4300/remoteEntry.js",
-            "mfe2": "mfe2@http://localhost:4400/remoteEntry.js"
+          "mfe1": "mfe1@http://localhost:4300/remoteEntry.js",
+          // "mfe2": "mfe2@http://localhost:4400/remoteEntry.js",
         },
         shared: share({
           "@angular/core": { singleton: true, strictVersion: true },

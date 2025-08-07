@@ -32,8 +32,11 @@ module.exports = {
         filename: "remoteEntry.js",
         exposes: {
             './CounterModule': './src/app/counter/counter.module.ts',
+            './CounterComponent': './src/app/counter/counter.component.ts',
             './ExposedServiceService': './src/app/exposed-service.service.ts',
             './PopupComponent': './src/app/popup/popup.component.ts',
+            './AppModule': './src/app/app.module.ts',
+            './AppComponent': './src/app/app.component.ts',
         
         },
         shared: share({

@@ -31,7 +31,9 @@ module.exports = {
         name: "mfe2",
         filename: "remoteEntry.js",
         exposes: {
-            './AppModule': './src/app/app.module.ts',
+          './AppComponent': './src/app/app.component.ts',
+           './AppModule': './src/app/app.module.ts',
+           './Mfe2Component': './src/app/mfe2/mfe2.component.ts',
         },
         shared: share({
           "@angular/core": { singleton: true, strictVersion: true, requiredVersion: 'auto' },
